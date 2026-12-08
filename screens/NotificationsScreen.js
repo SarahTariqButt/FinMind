@@ -17,7 +17,7 @@ export default function NotificationsScreen({ go }) {
         <Item
           name="savings"
           title="Savings update"
-          subtitle="New Laptop goal is 35% complete"
+          subtitle="New Laptop goal is 50% complete"
           onPress={() => go('savings')}
         />
 
