@@ -4,7 +4,8 @@ import {
   View,
   Image,
   Animated,
-  Easing
+  Easing,
+  Platform
 } from 'react-native';
 
 import Svg, {
@@ -75,19 +76,19 @@ export default function FinancialIntelligenceSplash({
     spin.setValue(0);
     progress.setValue(0);
 
-    const orbit = Animated.loop(
-      Animated.timing(spin, {
-        toValue: 1,
-        duration: 2000,
-        easing: Easing.linear,
-        useNativeDriver: true,
-        isInteraction: false
-      }),
-      {
-        iterations: -1,
-        resetBeforeIteration: true
-      }
-    );
+const orbit = Animated.loop(
+  Animated.timing(spin, {
+    toValue: 1,
+    duration: 2000,
+    easing: Easing.linear,
+    useNativeDriver: Platform.OS !== 'web',
+    isInteraction: false
+  }),
+  {
+    iterations: -1,
+    resetBeforeIteration: true
+  }
+);
 
     const load = Animated.timing(progress, {
       toValue: 1,
