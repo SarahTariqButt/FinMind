@@ -22,7 +22,7 @@ export default function ExpensesScreen({
           borderColor: '#345044',
           paddingLeft: compact ? 8 : 12,
           gap: 6, minWidth:0
-        }}><T bold green style={{fontSize:compact ? 13 : 15}}>✓ Within Budget</T><Small style={{fontSize:compact ? 12 : 13}}>Rs. 36,300 remaining from your monthly salary.</Small></View></Row></Card><Section title="Expense by Category" action="View Budgets" onPress={() => go('budgets')} /><Card>{[['food', 'Food', '12,000', 36, C.green], ['bag', 'Shopping', '10,000', 30, '#43b4f5'], ['expenses', 'Bills', '8,000', 24, '#f4cc62'], ['car', 'Transport', '3,700', 11, '#a78bfa']].map(([icon, name, amount, pct, color], i) => <Row key={name} style={i ? {
+        }}><T bold green style={{fontSize:compact ? 13 : 15}}>✓ Within Budget</T><Small style={{fontSize:compact ? 12 : 13}}>Rs. 36,300 remaining from your monthly salary.</Small></View></Row></Card><Section title="Expense by Category" action="View Budgets" onPress={() => go('budgets')} /><Card>{[['food', 'Food', '12,000', 36, C.green], ['bag', 'Shopping', '10,000', 30, C.green], ['expenses', 'Bills', '8,000', 24, C.green], ['car', 'Transport', '3,700', 11, C.green]].map(([icon, name, amount, pct, color], i) => <Row key={name} style={i ? {
         borderTopWidth: 1,
         borderColor: C.border,
         paddingTop: 12
